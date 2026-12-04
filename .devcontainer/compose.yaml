@@ -2,7 +2,7 @@ name: actions-test-dotnet
 
 services:
   dev:
-    image: docker.io/spritelydev/core-devcontainer:0.1.62@sha256:8d20c083d6274409cf34201cd91923238d8810257749f148a93e03f05c40f149
+    image: docker.io/spritelydev/core-devcontainer:0.1.68@sha256:b1ae0a00ecc0a0e9c9134560cf11a73d6d175bf38931f23fc9c4f68c4d1d1950
     # When running Podman, in order for bind mounts to be editable both inside and outside the
     # devcontainer, it must either run as `root` or the user id must be translated into the
     # container properly. Setting userns_mode to "keep-id" tells podman to not shift user ids and
