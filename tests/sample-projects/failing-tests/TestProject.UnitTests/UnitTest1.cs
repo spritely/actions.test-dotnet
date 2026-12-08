@@ -2,9 +2,9 @@ namespace TestProject.UnitTests;
 
 public class UnitTest1
 {
-    [Fact]
+    [Test]
     public void Test1()
     {
-        Assert.True(false);
+        Assert.Fail("This test fails on purpose.");
     }
 }
