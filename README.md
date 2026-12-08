@@ -91,7 +91,7 @@ Code coverage and trx reports are produced by MTP extensions, so each test proje
 <PackageReference Include="Microsoft.Testing.Extensions.TrxReport" Version="..." />
 ```
 
-`coverlet.MTP` requires Microsoft.Testing.Platform 2.0 or later, so the test framework must be built for that major: `xunit.v3` 4.x (`xunit.v3.mtp-v2`), MSTest 3.x or NUnit with its MTP adapter. `xunit.v3` 3.x targets Microsoft.Testing.Platform 1.x and cannot be used. `Microsoft.Testing.Extensions.TrxReport` must be a 2.x version for the same reason.
+`coverlet.MTP` requires Microsoft.Testing.Platform 2.0 or later, so the test framework must be built for that major: TUnit 1.x (`TUnit.Engine`), MSTest 3.x or NUnit with its MTP adapter. `Microsoft.Testing.Extensions.TrxReport` must be a 2.x version for the same reason.
 
 When a test project lacks these packages the test application rejects `--coverlet` / `--report-trx` and the run fails with a non-zero exit code.
 
