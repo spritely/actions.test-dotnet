@@ -3,7 +3,7 @@ set -euo pipefail
 
 # reportgenerator releases: https://www.nuget.org/packages/dotnet-reportgenerator-globaltool
 # renovate: datasource=nuget depName=dotnet-reportgenerator-globaltool
-REPORTGENERATOR_VERSION="${REPORTGENERATOR_VERSION:-5.4.8}"
+REPORTGENERATOR_VERSION="${REPORTGENERATOR_VERSION:-5.6.3}"
 
 # Default threshold if not provided
 COVERAGE_THRESHOLD=${COVERAGE_THRESHOLD:-90}
