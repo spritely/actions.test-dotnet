@@ -2,7 +2,7 @@ name: custom-package-registry
 
 services:
   dev:
-    image: mcr.microsoft.com/dotnet/sdk:10.0.405-resolute-amd64@sha256:c5d1621c865249ebc56f96d26d0ce97755891edb8f243a944dac722d57802519
+    image: mcr.microsoft.com/dotnet/sdk:10.0.405-resolute-amd64@sha256:f596bf143d3426b5359bcb03e62bbd57f6adbcb3842ba68fed2c84901a726dbe
     command: /bin/sh -c "sleep infinity"
     environment:
       - GITHUB_TOKEN=${GITHUB_TOKEN}
