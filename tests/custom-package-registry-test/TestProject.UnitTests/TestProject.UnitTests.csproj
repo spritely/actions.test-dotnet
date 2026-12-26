@@ -11,7 +11,7 @@
     <PackageReference Include="PublishProject" Version="1.0.0" />
     <PackageReference Include="coverlet.MTP" Version="10.1.1" />
     <PackageReference Include="Microsoft.Testing.Extensions.TrxReport" Version="2.5.3" />
-    <PackageReference Include="TUnit.Engine" Version="1.90.6" />
+    <PackageReference Include="TUnit.Engine" Version="1.91.2" />
   </ItemGroup>
 
   <ItemGroup>
