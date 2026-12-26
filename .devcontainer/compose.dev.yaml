@@ -25,7 +25,7 @@ services:
 
   # Holds the real credentials and injects them into outbound requests
   credentials-proxy:
-    image: docker.io/spritelydev/credentials-proxy:0.3.59@sha256:0017ba01184eff2451e293a272f0b68fc7287f46894103f01d0d6b51c8928467
+    image: docker.io/spritelydev/credentials-proxy:0.3.61@sha256:7cd7df26fa896ab982d03b566bf3d5783756e62084cc0ebea7e4191abf38c3dc
     environment:
       # host -> secret names the client is allowed to request for that host.
       # injector.py derives its --allow-hosts intercept list from these hosts too.
